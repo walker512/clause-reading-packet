@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "fictional-archive",
+      "revision": "r1",
+      "text": "星港故事档案（虚构）\n存放规则：借出的纸样须在三天内送回。\n开放时间：周六上午。\n"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "return-window",
+      "source_id": "fictional-archive",
+      "expected_revision": "r1",
+      "expected_source_sha256": "404fdd41d35e7700c76120f5eb9bdfe111e6976a86fdded9b2d1fb8a4a21c3e4",
+      "start": 16,
+      "end": 29,
+      "quote": "借出的纸样须在三天内送回。",
+      "explanation": "这条写的是纸样从借出到送回的时限。",
+      "examples": [
+        {
+          "id": "reading-only",
+          "text": "例如先区分借出和归还两个动作。此例不说明何时起算。"
+        }
+      ]
+    }
+  ]
+}
